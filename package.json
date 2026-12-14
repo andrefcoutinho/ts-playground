@@ -1,0 +1,17 @@
+{
+  "name": "ts-playground",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Rascunhos de TypeScript da formação Playwright com TypeScript (Labs 01 a 12)",
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "test": "playwright test",
+    "test:ui": "playwright test --ui"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.65.2",
+    "@types/node": "^26.6.11",
+    "tsx": "^4.23.15",
+    "typescript": "^6.0.3"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "name": "qa",
+  "baseUrl": "http://localhost:3000",
+  "timeoutMs": 10000,
+  "browsers": ["chromium", "firefox"],
+  "db": {
+    "host": "localhost",
+    "database": "loja"
+  }
+}
